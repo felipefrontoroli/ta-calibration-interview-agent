@@ -1,0 +1,135 @@
+{
+  "role_title": "Staff Software Engineer — Platform & Distributed Systems",
+  "department": "Engineering",
+  "location": "São Paulo, Brazil (Hybrid)",
+  "tenure_context_prompt_below_months": 14,
+  "competencies": [
+    {
+      "name": "Distributed Systems & Architecture Ownership",
+      "weight": 0.3,
+      "must_have": true,
+      "definition": "Design, evolve, and operate resilient, high-throughput backend systems in production.",
+      "evidence_signals": [
+        "Architected or evolved distributed services",
+        "Owned high-availability production workloads",
+        "Made documented scalability or latency trade-offs"
+      ],
+      "demo_phrases": [
+        "distributed systems",
+        "microservices",
+        "high availability",
+        "latency",
+        "throughput",
+        "event-driven"
+      ],
+      "interview_question": "Tell me about a system you designed or significantly changed that had to handle heavy load or stay available through failures. What were the main constraints, which options did you consider, and what did you choose?",
+      "listen_for": [
+        "Which design decisions were personally theirs versus the team's",
+        "Concrete constraints such as load, latency or failure modes",
+        "Trade-offs considered and why one option won",
+        "How the result was measured in production"
+      ]
+    },
+    {
+      "name": "Technical Leadership & Cross-Squad Alignment",
+      "weight": 0.25,
+      "must_have": true,
+      "definition": "Drive technical direction across multiple squads, unblock complex dependencies, and mentor senior engineers.",
+      "evidence_signals": [
+        "Led technical architecture across multiple teams",
+        "Authored RFCs or engineering standards",
+        "Mentored senior or mid-level engineers"
+      ],
+      "demo_phrases": [
+        "technical leadership",
+        "cross-functional",
+        "mentored",
+        "RFC",
+        "architecture review",
+        "staff engineer"
+      ],
+      "interview_question": "Tell me about a technical decision you drove that affected teams outside your own. How did you get agreement, and what happened when someone disagreed?",
+      "listen_for": [
+        "Scope: how many teams were affected and how senior the people involved were",
+        "How agreement was built (written proposals, reviews, prototypes)",
+        "How disagreement was handled",
+        "How they helped other engineers grow along the way"
+      ]
+    },
+    {
+      "name": "Observability, Reliability & Operational Rigor",
+      "weight": 0.2,
+      "must_have": false,
+      "definition": "Establish SLIs/SLOs, automated testing, incident response practices, and CI/CD quality gates.",
+      "evidence_signals": [
+        "Defined SLIs/SLOs or reliability metrics",
+        "Reduced incident frequency or MTTR",
+        "Built automated deployment or observability pipelines"
+      ],
+      "demo_phrases": [
+        "observability",
+        "SLO",
+        "MTTR",
+        "CI/CD",
+        "automated testing",
+        "incident response"
+      ],
+      "interview_question": "Describe a production incident you were close to. How was it detected, what did you personally do, and what changed afterwards?",
+      "listen_for": [
+        "How detection worked (alerts, service-level targets, dashboards)",
+        "Their own role during the incident",
+        "Lasting changes to process, tests or tooling",
+        "Any measured improvement afterwards"
+      ]
+    },
+    {
+      "name": "Data Modeling & Cloud Infrastructure",
+      "weight": 0.15,
+      "must_have": false,
+      "definition": "Design scalable data storage patterns and cloud-native infrastructure.",
+      "evidence_signals": [
+        "Designed relational or NoSQL data schemas at scale",
+        "Operated cloud infrastructure (AWS/GCP/Kubernetes)"
+      ],
+      "demo_phrases": [
+        "Kubernetes",
+        "AWS",
+        "PostgreSQL",
+        "Kafka",
+        "data modeling",
+        "cloud infrastructure"
+      ],
+      "interview_question": "Walk me through a data model or piece of infrastructure you built that later had to change. What forced the change, and how did you carry it out safely?",
+      "listen_for": [
+        "Reasoning behind the original design",
+        "What signal showed it needed to change",
+        "How the migration avoided data loss or downtime",
+        "Hands-on depth with the platforms used"
+      ]
+    },
+    {
+      "name": "Product & Business Impact Orientation",
+      "weight": 0.1,
+      "must_have": false,
+      "definition": "Connect technical decisions directly to measurable customer, cost, or delivery outcomes.",
+      "evidence_signals": [
+        "Quantified business, cost, or delivery impact",
+        "Partnered with product leadership on roadmap trade-offs"
+      ],
+      "demo_phrases": [
+        "cost reduction",
+        "product roadmap",
+        "stakeholders",
+        "conversion",
+        "delivery velocity",
+        "business impact"
+      ],
+      "interview_question": "Tell me about a time you changed a technical plan because of a customer, cost or delivery constraint. Who was involved, and how did you know it was the right call?",
+      "listen_for": [
+        "Who raised the constraint and how they worked with product or business partners",
+        "The trade-off made and what was given up",
+        "A measurable outcome, or an honest account of why there wasn't one"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "CAND-101",
+    "name": "Camila Ferreira",
+    "current_role": "Staff Backend Engineer (Synthetic Profile)",
+    "avg_tenure_months": 32,
+    "summary": "Staff engineer specializing in distributed systems, event-driven microservices, and cross-squad technical leadership for financial infrastructure.",
+    "experience": [
+      "Led technical leadership and architecture review across four core payments squads.",
+      "Designed event-driven microservices on AWS, Kubernetes, and Kafka supporting high availability and sub-50ms p99 latency.",
+      "Authored engineering RFC standards and mentored 12 senior and mid-level engineers.",
+      "Established SLO dashboards, CI/CD quality gates, and incident response playbooks, cutting production MTTR by 45%."
+    ],
+    "highlights": [
+      "Reduced p99 API latency from 180ms to 42ms while achieving 35% cloud infrastructure cost reduction.",
+      "Led architecture migration across 4 engineering squads with zero customer-facing downtime."
+    ],
+    "skills": [
+      "distributed systems",
+      "microservices",
+      "Kafka",
+      "Kubernetes",
+      "AWS",
+      "observability",
+      "technical leadership"
+    ]
+  },
+  {
+    "id": "CAND-102",
+    "name": "Bruno Carvalho",
+    "current_role": "Senior Software Engineer (Synthetic Profile)",
+    "avg_tenure_months": 22,
+    "summary": "Backend engineer focused on API development, PostgreSQL optimization, and automated testing in cloud environments.",
+    "experience": [
+      "Built and maintained backend services using Python, PostgreSQL, and AWS.",
+      "Improved CI/CD pipelines and automated testing coverage across core repositories.",
+      "Collaborated with product stakeholders to deliver customer onboarding features."
+    ],
+    "highlights": [
+      "Reduced database query latency by 30% on core account endpoints."
+    ],
+    "skills": [
+      "PostgreSQL",
+      "AWS",
+      "CI/CD",
+      "automated testing",
+      "latency"
+    ]
+  },
+  {
+    "id": "CAND-103",
+    "name": "Diego Martins",
+    "current_role": "Tech Lead — Core Integrations (Synthetic Profile)",
+    "avg_tenure_months": 11,
+    "summary": "Backend tech lead experienced in cloud infrastructure, Kafka pipelines, and cross-functional delivery.",
+    "experience": [
+      "Coordinated cross-functional integration delivery with external partners.",
+      "Built Kafka streaming consumers and PostgreSQL data modeling for transaction events.",
+      "Mentored junior developers on code quality and automated testing."
+    ],
+    "highlights": [
+      "Delivered real-time event ingestion pipeline processing 15k events/sec."
+    ],
+    "skills": [
+      "Kafka",
+      "PostgreSQL",
+      "data modeling",
+      "cross-functional",
+      "mentored"
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "candidate_id": "CAND-101",
+    "reviewer": "reviewer_1",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  },
+  {
+    "candidate_id": "CAND-101",
+    "reviewer": "reviewer_2",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  },
+  {
+    "candidate_id": "CAND-102",
+    "reviewer": "reviewer_1",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  },
+  {
+    "candidate_id": "CAND-102",
+    "reviewer": "reviewer_2",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  },
+  {
+    "candidate_id": "CAND-103",
+    "reviewer": "reviewer_1",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  },
+  {
+    "candidate_id": "CAND-103",
+    "reviewer": "reviewer_2",
+    "recommendation": null,
+    "competency_scores": {
+      "Distributed Systems & Architecture Ownership": null,
+      "Technical Leadership & Cross-Squad Alignment": null,
+      "Observability, Reliability & Operational Rigor": null,
+      "Data Modeling & Cloud Infrastructure": null,
+      "Product & Business Impact Orientation": null
+    },
+    "notes": ""
+  }
+]

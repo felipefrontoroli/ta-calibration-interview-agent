@@ -1,0 +1,15 @@
+Summary
+Platform engineer (synthetic profile) building reliable backend services for
+logistics and payments teams.
+
+Experience
+- Migrated order routing to event-driven microservices on Kubernetes, handling
+  peak traffic of 9k requests per second.
+- Introduced SLO-based alerting and on-call runbooks for six services.
+- Mentored three engineers through their first production launches.
+
+Achievements
+• Cut deployment time from 40 minutes to 8 minutes by rebuilding the CI/CD pipeline.
+
+Skills
+Go, Kafka, PostgreSQL, Kubernetes, Terraform

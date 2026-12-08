@@ -1,0 +1,542 @@
+[
+  {
+    "candidate_id": "CAND-101",
+    "candidate_name": "Camila Ferreira",
+    "overall_weighted_score": 4.29,
+    "evidence_coverage_pct": 100.0,
+    "must_haves_not_demonstrated": [],
+    "recommendation": "Advance",
+    "recommendation_rationale": "Profile evidence covers the rubric well and every must-have is demonstrated; run the structured interview and validate the claims.",
+    "competencies": [
+      {
+        "name": "Distributed Systems & Architecture Ownership",
+        "weight": 0.3,
+        "must_have": true,
+        "score": 4.6,
+        "evidence_status": "demonstrated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "quote": "Designed event-driven microservices on AWS, Kubernetes, and Kafka supporting high availability and sub-50ms p99 latency.",
+            "source_field": "experience",
+            "supports": "demo keyword match: microservices, high availability, latency, event-driven"
+          },
+          {
+            "quote": "Staff engineer specializing in distributed systems, event-driven microservices, and cross-squad technical leadership for financial infrastructure.",
+            "source_field": "summary",
+            "supports": "demo keyword match: distributed systems, microservices, event-driven"
+          },
+          {
+            "quote": "Reduced p99 API latency from 180ms to 42ms while achieving 35% cloud infrastructure cost reduction.",
+            "source_field": "highlights",
+            "supports": "demo keyword match: latency"
+          }
+        ],
+        "what_is_missing": [
+          "throughput"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Technical Leadership & Cross-Squad Alignment",
+        "weight": 0.25,
+        "must_have": true,
+        "score": 4.6,
+        "evidence_status": "demonstrated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "quote": "Staff engineer specializing in distributed systems, event-driven microservices, and cross-squad technical leadership for financial infrastructure.",
+            "source_field": "summary",
+            "supports": "demo keyword match: technical leadership, staff engineer"
+          },
+          {
+            "quote": "Led technical leadership and architecture review across four core payments squads.",
+            "source_field": "experience",
+            "supports": "demo keyword match: technical leadership, architecture review"
+          },
+          {
+            "quote": "Authored engineering RFC standards and mentored 12 senior and mid-level engineers.",
+            "source_field": "experience",
+            "supports": "demo keyword match: mentored, RFC"
+          }
+        ],
+        "what_is_missing": [
+          "cross-functional"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Observability, Reliability & Operational Rigor",
+        "weight": 0.2,
+        "must_have": false,
+        "score": 4.2,
+        "evidence_status": "demonstrated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "quote": "Established SLO dashboards, CI/CD quality gates, and incident response playbooks, cutting production MTTR by 45%.",
+            "source_field": "experience",
+            "supports": "demo keyword match: SLO, MTTR, CI/CD, incident response"
+          }
+        ],
+        "what_is_missing": [
+          "observability",
+          "automated testing"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Data Modeling & Cloud Infrastructure",
+        "weight": 0.15,
+        "must_have": false,
+        "score": 4.2,
+        "evidence_status": "demonstrated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "quote": "Designed event-driven microservices on AWS, Kubernetes, and Kafka supporting high availability and sub-50ms p99 latency.",
+            "source_field": "experience",
+            "supports": "demo keyword match: Kubernetes, AWS, Kafka"
+          },
+          {
+            "quote": "Reduced p99 API latency from 180ms to 42ms while achieving 35% cloud infrastructure cost reduction.",
+            "source_field": "highlights",
+            "supports": "demo keyword match: cloud infrastructure"
+          }
+        ],
+        "what_is_missing": [
+          "PostgreSQL",
+          "data modeling"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Product & Business Impact Orientation",
+        "weight": 0.1,
+        "must_have": false,
+        "score": 2.9,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Reduced p99 API latency from 180ms to 42ms while achieving 35% cloud infrastructure cost reduction.",
+            "source_field": "highlights",
+            "supports": "demo keyword match: cost reduction"
+          }
+        ],
+        "what_is_missing": [
+          "product roadmap",
+          "stakeholders",
+          "conversion",
+          "delivery velocity",
+          "business impact"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      }
+    ],
+    "verification_flags": [],
+    "interview_questions": [
+      {
+        "competency": "Product & Business Impact Orientation",
+        "question": "Tell me about a time you changed a technical plan because of a customer, cost or delivery constraint. Who was involved, and how did you know it was the right call?",
+        "why_this_question": "Profile evidence for this area is incomplete. The question is behavioral and does not name the competency, so the answer reflects experience rather than rubric wording.",
+        "what_to_listen_for": [
+          "Who raised the constraint and how they worked with product or business partners",
+          "The trade-off made and what was given up",
+          "A measurable outcome, or an honest account of why there wasn't one"
+        ]
+      },
+      {
+        "competency": "Claim validation",
+        "question": "You mention: “Reduced p99 API latency from 180ms to 42ms while achieving 35% cloud infrastructure cost reduction.” Walk me through it: what was the starting point, what did you personally do, how was the result measured, and what did you trade off?",
+        "why_this_question": "Validates a specific achievement stated in the profile.",
+        "what_to_listen_for": [
+          "Baseline and how the result was measured",
+          "Individual contribution versus team result",
+          "Trade-offs, timeframe and attribution"
+        ]
+      },
+      {
+        "competency": "Claim validation",
+        "question": "You mention: “Led architecture migration across 4 engineering squads with zero customer-facing downtime.” Walk me through it: what was the starting point, what did you personally do, how was the result measured, and what did you trade off?",
+        "why_this_question": "Validates a specific achievement stated in the profile.",
+        "what_to_listen_for": [
+          "Baseline and how the result was measured",
+          "Individual contribution versus team result",
+          "Trade-offs, timeframe and attribution"
+        ]
+      }
+    ],
+    "evaluation_mode": "demo_keyword_harness",
+    "limitations": [
+      "Demo mode is a keyword-matching harness for testing the workflow. It does not assess competence.",
+      "It misses evidence phrased differently from the configured keywords and can credit keywords used in unrelated contexts.",
+      "A missing keyword is not evidence of missing competence.",
+      "Human review is required; this output must not be used for automated rejection."
+    ]
+  },
+  {
+    "candidate_id": "CAND-102",
+    "candidate_name": "Bruno Carvalho",
+    "overall_weighted_score": 3.09,
+    "evidence_coverage_pct": 75.0,
+    "must_haves_not_demonstrated": [
+      "Distributed Systems & Architecture Ownership",
+      "Technical Leadership & Cross-Squad Alignment"
+    ],
+    "recommendation": "Focus",
+    "recommendation_rationale": "Must-have competencies not yet demonstrated in the profile: Distributed Systems & Architecture Ownership; Technical Leadership & Cross-Squad Alignment. Cover these first in the interview before weighing anything else.",
+    "competencies": [
+      {
+        "name": "Distributed Systems & Architecture Ownership",
+        "weight": 0.3,
+        "must_have": true,
+        "score": 2.9,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Reduced database query latency by 30% on core account endpoints.",
+            "source_field": "highlights",
+            "supports": "demo keyword match: latency"
+          }
+        ],
+        "what_is_missing": [
+          "distributed systems",
+          "microservices",
+          "high availability",
+          "throughput",
+          "event-driven"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Technical Leadership & Cross-Squad Alignment",
+        "weight": 0.25,
+        "must_have": true,
+        "score": null,
+        "evidence_status": "not_evidenced",
+        "confidence": "low",
+        "evidence": [],
+        "what_is_missing": [
+          "technical leadership",
+          "cross-functional",
+          "mentored",
+          "RFC",
+          "architecture review",
+          "staff engineer"
+        ],
+        "assessment": "No configured keyword appears in the profile. This is not evidence that the candidate lacks the competency."
+      },
+      {
+        "name": "Observability, Reliability & Operational Rigor",
+        "weight": 0.2,
+        "must_have": false,
+        "score": 3.3,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Improved CI/CD pipelines and automated testing coverage across core repositories.",
+            "source_field": "experience",
+            "supports": "demo keyword match: CI/CD, automated testing"
+          },
+          {
+            "quote": "Backend engineer focused on API development, PostgreSQL optimization, and automated testing in cloud environments.",
+            "source_field": "summary",
+            "supports": "demo keyword match: automated testing"
+          }
+        ],
+        "what_is_missing": [
+          "observability",
+          "SLO",
+          "MTTR",
+          "incident response"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Data Modeling & Cloud Infrastructure",
+        "weight": 0.15,
+        "must_have": false,
+        "score": 3.3,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Built and maintained backend services using Python, PostgreSQL, and AWS.",
+            "source_field": "experience",
+            "supports": "demo keyword match: AWS, PostgreSQL"
+          },
+          {
+            "quote": "Backend engineer focused on API development, PostgreSQL optimization, and automated testing in cloud environments.",
+            "source_field": "summary",
+            "supports": "demo keyword match: PostgreSQL"
+          }
+        ],
+        "what_is_missing": [
+          "Kubernetes",
+          "Kafka",
+          "data modeling",
+          "cloud infrastructure"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Product & Business Impact Orientation",
+        "weight": 0.1,
+        "must_have": false,
+        "score": 2.9,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Collaborated with product stakeholders to deliver customer onboarding features.",
+            "source_field": "experience",
+            "supports": "demo keyword match: stakeholders"
+          }
+        ],
+        "what_is_missing": [
+          "cost reduction",
+          "product roadmap",
+          "conversion",
+          "delivery velocity",
+          "business impact"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      }
+    ],
+    "verification_flags": [
+      {
+        "type": "missing_must_have",
+        "severity": "review",
+        "note": "No profile evidence for must-have 'Technical Leadership & Cross-Squad Alignment'. Clarify with the candidate; absence from a resume is not proof of inability."
+      }
+    ],
+    "interview_questions": [
+      {
+        "competency": "Distributed Systems & Architecture Ownership",
+        "question": "Tell me about a system you designed or significantly changed that had to handle heavy load or stay available through failures. What were the main constraints, which options did you consider, and what did you choose?",
+        "why_this_question": "Profile evidence for this area (must-have) is incomplete. The question is behavioral and does not name the competency, so the answer reflects experience rather than rubric wording.",
+        "what_to_listen_for": [
+          "Which design decisions were personally theirs versus the team's",
+          "Concrete constraints such as load, latency or failure modes",
+          "Trade-offs considered and why one option won",
+          "How the result was measured in production"
+        ]
+      },
+      {
+        "competency": "Technical Leadership & Cross-Squad Alignment",
+        "question": "Tell me about a technical decision you drove that affected teams outside your own. How did you get agreement, and what happened when someone disagreed?",
+        "why_this_question": "Profile evidence for this area (must-have) is absent. The question is behavioral and does not name the competency, so the answer reflects experience rather than rubric wording.",
+        "what_to_listen_for": [
+          "Scope: how many teams were affected and how senior the people involved were",
+          "How agreement was built (written proposals, reviews, prototypes)",
+          "How disagreement was handled",
+          "How they helped other engineers grow along the way"
+        ]
+      },
+      {
+        "competency": "Claim validation",
+        "question": "You mention: “Reduced database query latency by 30% on core account endpoints.” Walk me through it: what was the starting point, what did you personally do, how was the result measured, and what did you trade off?",
+        "why_this_question": "Validates a specific achievement stated in the profile.",
+        "what_to_listen_for": [
+          "Baseline and how the result was measured",
+          "Individual contribution versus team result",
+          "Trade-offs, timeframe and attribution"
+        ]
+      }
+    ],
+    "evaluation_mode": "demo_keyword_harness",
+    "limitations": [
+      "Demo mode is a keyword-matching harness for testing the workflow. It does not assess competence.",
+      "It misses evidence phrased differently from the configured keywords and can credit keywords used in unrelated contexts.",
+      "A missing keyword is not evidence of missing competence.",
+      "Human review is required; this output must not be used for automated rejection."
+    ]
+  },
+  {
+    "candidate_id": "CAND-103",
+    "candidate_name": "Diego Martins",
+    "overall_weighted_score": 3.39,
+    "evidence_coverage_pct": 60.0,
+    "must_haves_not_demonstrated": [
+      "Distributed Systems & Architecture Ownership",
+      "Technical Leadership & Cross-Squad Alignment"
+    ],
+    "recommendation": "Focus",
+    "recommendation_rationale": "Must-have competencies not yet demonstrated in the profile: Distributed Systems & Architecture Ownership; Technical Leadership & Cross-Squad Alignment. Cover these first in the interview before weighing anything else.",
+    "competencies": [
+      {
+        "name": "Distributed Systems & Architecture Ownership",
+        "weight": 0.3,
+        "must_have": true,
+        "score": null,
+        "evidence_status": "not_evidenced",
+        "confidence": "low",
+        "evidence": [],
+        "what_is_missing": [
+          "distributed systems",
+          "microservices",
+          "high availability",
+          "latency",
+          "throughput",
+          "event-driven"
+        ],
+        "assessment": "No configured keyword appears in the profile. This is not evidence that the candidate lacks the competency."
+      },
+      {
+        "name": "Technical Leadership & Cross-Squad Alignment",
+        "weight": 0.25,
+        "must_have": true,
+        "score": 3.3,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Backend tech lead experienced in cloud infrastructure, Kafka pipelines, and cross-functional delivery.",
+            "source_field": "summary",
+            "supports": "demo keyword match: cross-functional"
+          },
+          {
+            "quote": "Coordinated cross-functional integration delivery with external partners.",
+            "source_field": "experience",
+            "supports": "demo keyword match: cross-functional"
+          },
+          {
+            "quote": "Mentored junior developers on code quality and automated testing.",
+            "source_field": "experience",
+            "supports": "demo keyword match: mentored"
+          }
+        ],
+        "what_is_missing": [
+          "technical leadership",
+          "RFC",
+          "architecture review",
+          "staff engineer"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Observability, Reliability & Operational Rigor",
+        "weight": 0.2,
+        "must_have": false,
+        "score": 2.9,
+        "evidence_status": "partial",
+        "confidence": "low",
+        "evidence": [
+          {
+            "quote": "Mentored junior developers on code quality and automated testing.",
+            "source_field": "experience",
+            "supports": "demo keyword match: automated testing"
+          }
+        ],
+        "what_is_missing": [
+          "observability",
+          "SLO",
+          "MTTR",
+          "CI/CD",
+          "incident response"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Data Modeling & Cloud Infrastructure",
+        "weight": 0.15,
+        "must_have": false,
+        "score": 4.2,
+        "evidence_status": "demonstrated",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "quote": "Built Kafka streaming consumers and PostgreSQL data modeling for transaction events.",
+            "source_field": "experience",
+            "supports": "demo keyword match: PostgreSQL, Kafka, data modeling"
+          },
+          {
+            "quote": "Backend tech lead experienced in cloud infrastructure, Kafka pipelines, and cross-functional delivery.",
+            "source_field": "summary",
+            "supports": "demo keyword match: Kafka, cloud infrastructure"
+          }
+        ],
+        "what_is_missing": [
+          "Kubernetes",
+          "AWS"
+        ],
+        "assessment": "Keyword signal found in a described responsibility or achievement; verify scope, ownership and outcome."
+      },
+      {
+        "name": "Product & Business Impact Orientation",
+        "weight": 0.1,
+        "must_have": false,
+        "score": null,
+        "evidence_status": "not_evidenced",
+        "confidence": "low",
+        "evidence": [],
+        "what_is_missing": [
+          "cost reduction",
+          "product roadmap",
+          "stakeholders",
+          "conversion",
+          "delivery velocity",
+          "business impact"
+        ],
+        "assessment": "No configured keyword appears in the profile. This is not evidence that the candidate lacks the competency."
+      }
+    ],
+    "verification_flags": [
+      {
+        "type": "missing_must_have",
+        "severity": "review",
+        "note": "No profile evidence for must-have 'Distributed Systems & Architecture Ownership'. Clarify with the candidate; absence from a resume is not proof of inability."
+      },
+      {
+        "type": "context_to_clarify",
+        "severity": "info",
+        "note": "Average tenure is listed as 11 months. If relevant, invite the candidate to give context on career moves. This did not affect scores or guidance."
+      }
+    ],
+    "interview_questions": [
+      {
+        "competency": "Distributed Systems & Architecture Ownership",
+        "question": "Tell me about a system you designed or significantly changed that had to handle heavy load or stay available through failures. What were the main constraints, which options did you consider, and what did you choose?",
+        "why_this_question": "Profile evidence for this area (must-have) is absent. The question is behavioral and does not name the competency, so the answer reflects experience rather than rubric wording.",
+        "what_to_listen_for": [
+          "Which design decisions were personally theirs versus the team's",
+          "Concrete constraints such as load, latency or failure modes",
+          "Trade-offs considered and why one option won",
+          "How the result was measured in production"
+        ]
+      },
+      {
+        "competency": "Technical Leadership & Cross-Squad Alignment",
+        "question": "Tell me about a technical decision you drove that affected teams outside your own. How did you get agreement, and what happened when someone disagreed?",
+        "why_this_question": "Profile evidence for this area (must-have) is incomplete. The question is behavioral and does not name the competency, so the answer reflects experience rather than rubric wording.",
+        "what_to_listen_for": [
+          "Scope: how many teams were affected and how senior the people involved were",
+          "How agreement was built (written proposals, reviews, prototypes)",
+          "How disagreement was handled",
+          "How they helped other engineers grow along the way"
+        ]
+      },
+      {
+        "competency": "Claim validation",
+        "question": "You mention: “Delivered real-time event ingestion pipeline processing 15k events/sec.” Walk me through it: what was the starting point, what did you personally do, how was the result measured, and what did you trade off?",
+        "why_this_question": "Validates a specific achievement stated in the profile.",
+        "what_to_listen_for": [
+          "Baseline and how the result was measured",
+          "Individual contribution versus team result",
+          "Trade-offs, timeframe and attribution"
+        ]
+      }
+    ],
+    "evaluation_mode": "demo_keyword_harness",
+    "limitations": [
+      "Demo mode is a keyword-matching harness for testing the workflow. It does not assess competence.",
+      "It misses evidence phrased differently from the configured keywords and can credit keywords used in unrelated contexts.",
+      "A missing keyword is not evidence of missing competence.",
+      "Human review is required; this output must not be used for automated rejection."
+    ]
+  }
+]
